@@ -1,3 +1,12 @@
+## [6.0.22](https://github.com/admiralcloud/ac-redislock/compare/v6.0.21..v6.0.22) (2026-12-31 11:59:13)
+
+
+### Chores
+
+
+* **App:** Updated packages | MP | [002415706a1525c7e233644720e0a990da0e74b2](https://github.com/admiralcloud/ac-redislock/commit/002415706a1525c7e233644720e0a990da0e74b2)    
+Updated packages  
+Co-Authored-By: Claude Sonnet 5.6 <noreply@anthropic.com>
 ## [6.0.21](https://github.com/admiralcloud/ac-redislock/compare/v6.0.20..v6.0.21) (2026-12-30 20:11:25)
 
 
